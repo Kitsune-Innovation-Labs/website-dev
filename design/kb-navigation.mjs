@@ -9,7 +9,8 @@ import "/assets/kil-site-header.mjs";
   const brand=document.createElement("span");brand.className="kb-chrome-brand";brand.textContent="Kitsunebi 狐火";
   const links=document.createElement("div");links.className="kb-chrome-links";
   const routes=[
-    {key:"design",name:"Design Lab",url:"/design/"},
+    {key:"portal",name:"Kitsune Design",url:"/design/"},
+    {key:"design",name:"Design Lab",url:"/design/kitsunebi/lab/"},
     {key:"studio",name:"Voice Studio",url:"/design/voice-lab/"},
     {key:"research",name:"Research Library",url:"/design/research/"}
   ];

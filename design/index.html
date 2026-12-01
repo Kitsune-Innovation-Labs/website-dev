@@ -1,22 +1,56 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Kitsunebi Lab</title>
-    <meta
-      name="description"
-      content="The Kitsunebi Lab: where the Kitsunebi design language is developed, tested and studied."
-    />
-    <meta name="color-scheme" content="light" />
-    <script type="module" crossorigin src="./assets/index-YxUlv8fD.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DX6uU6Iw.css">
-    <link rel="stylesheet" href="/assets/kil-site-header.css">
-    <script type="module" src="/assets/kil-site-header.mjs"></script>
-    <link rel="stylesheet" href="./kb-navigation.css">
-    <script type="module" src="./kb-navigation.mjs"></script>
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Kitsune Design</title>
+  <link rel="stylesheet" href="/assets/kil-site-header.css">
+  <link rel="stylesheet" href="/design/portal.css">
+  <script type="module" src="/assets/kil-site-header.mjs"></script>
+
+</head>
+<body class="design-portal">
+  <a class="portal-skip" href="#main">Skip to content</a>
+  <div data-kil-header></div>
+  <div class="portal-bar">
+    <div class="portal-wrap">
+      <a class="portal-brand" href="/design/">Kitsune Design</a>
+      <nav aria-label="Kitsune Design"><a href="/design/kitsunebi/">Kitsunebi</a><a href="/design/research/">Research</a><a href="/design/inkui/">inkUI</a><a href="/design/inkui/components/">Button</a><a href="/design/inkui/lab/">Lab</a></nav>
+    </div>
+  </div>
+  <main class="portal-wrap" id="main">
+    <header class="portal-hero">
+      <div>
+        <h1>Kitsune<br>Design</h1>
+        <p>Our framework for human agency and the design language that puts it into practice.</p>
+        <a class="portal-cta" href="/design/inkui/lab/">Try the Button specimen <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="portal-pigments" aria-hidden="true"><i></i><i></i><i></i></div>
+    </header>
+    <div class="portal-grid">
+      <section class="portal-card portal-blue">
+        <p class="portal-kicker">Design framework</p>
+        <h2>Kitsunebi <span lang="ja">狐火</span></h2>
+        <p>One Language, Infinite Voices.</p>
+        <div class="portal-links">
+          <a href="/design/kitsunebi/">Framework</a>
+          <a href="/design/kitsunebi/#principles">Principles</a>
+          <a href="/design/research/">Research</a>
+        </div>
+      </section>
+      <section class="portal-card portal-pink">
+        <p class="portal-kicker">Design language</p>
+        <h2>inkUI</h2>
+        <p>True to Colour.</p>
+        <div class="portal-links">
+          <a href="/design/inkui/foundations/">Foundations</a>
+          <a href="/design/inkui/components/">Components</a>
+          <a href="/design/inkui/lab/">Lab</a>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="portal-wrap portal-footer"><a href="/">Kitsune Innovation Labs</a><a href="/design/">Kitsune Design</a></footer>
+</body>
 </html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Button Specimen · Kitsune Design</title>
+  <link rel="stylesheet" href="/assets/kil-site-header.css">
+  <link rel="stylesheet" href="/design/portal.css">
+  <script type="module" src="/assets/kil-site-header.mjs"></script>
+  <script type="module" src="/design/button-specimen.mjs"></script>
+</head>
+<body class="design-portal">
+  <a class="portal-skip" href="#main">Skip to content</a>
+  <div data-kil-header></div>
+  <div class="portal-bar">
+    <div class="portal-wrap">
+      <a class="portal-brand" href="/design/">Kitsune Design</a>
+      <nav aria-label="Kitsune Design"><a href="/design/kitsunebi/">Kitsunebi</a><a href="/design/research/">Research</a><a href="/design/inkui/">inkUI</a><a href="/design/inkui/components/">Button</a><a href="/design/inkui/lab/" aria-current="page">Lab</a></nav>
+    </div>
+  </div>
+  <main class="portal-wrap" id="main">
+    <header class="portal-intro">
+      <p class="portal-kicker">inkUI · Lab</p>
+      <h1>Button specimen</h1>
+      <p>Change the control’s expression, then click it or use Tab and Enter or Space to try its behaviour.</p>
+    </header>
+    <div class="specimen">
+      <fieldset id="button-controls" disabled>
+        <legend>Specimen controls</legend>
+        <label>Variant <select id="button-variant"><option value="filled">Filled</option><option value="outline">Outline</option><option value="quiet">Quiet</option></select></label>
+        <label>Pigment <select id="button-pigment"><option value="foxfire">Foxfire</option><option value="sakura">Sakura</option><option value="peach">Peach</option></select></label>
+        <label>Density <select id="button-density"><option value="regular">Regular</option><option value="compact">Compact</option></select></label>
+        <label class="specimen-check"><input type="checkbox" id="button-icon" checked> Show icon</label>
+        <label class="specimen-check"><input type="checkbox" id="button-disabled"> Disable button</label>
+      </fieldset>
+      <div class="specimen-stage">
+        <button class="ink-button" id="demo-button" type="button" disabled><span id="demo-icon" aria-hidden="true">✓</span> Apply changes</button>
+        <p role="status" id="button-result">Ready</p>
+        <noscript><p>Enable JavaScript to try the controls.</p></noscript>
+      </div>
+    </div>
+    <p><a href="/design/inkui/components/">See the Button anatomy</a></p>
+  </main>
+  <footer class="portal-wrap portal-footer"><a href="/">Kitsune Innovation Labs</a><a href="/design/">Kitsune Design</a></footer>
+</body>
+</html>
